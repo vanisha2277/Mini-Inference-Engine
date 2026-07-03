@@ -1,0 +1,96 @@
+{
+  "naive": [
+    {
+      "wall_time_s": 0.066,
+      "total_output_tokens": 20,
+      "throughput_tok_s": 300.81,
+      "latency_p50_s": 0.066,
+      "latency_p99_s": 0.066,
+      "ttft_p50_s": 0.007,
+      "concurrency": 1
+    },
+    {
+      "wall_time_s": 0.127,
+      "total_output_tokens": 40,
+      "throughput_tok_s": 314.64,
+      "latency_p50_s": 0.065,
+      "latency_p99_s": 0.065,
+      "ttft_p50_s": 0.004,
+      "concurrency": 2
+    },
+    {
+      "wall_time_s": 0.258,
+      "total_output_tokens": 80,
+      "throughput_tok_s": 309.63,
+      "latency_p50_s": 0.065,
+      "latency_p99_s": 0.066,
+      "ttft_p50_s": 0.005,
+      "concurrency": 4
+    },
+    {
+      "wall_time_s": 0.512,
+      "total_output_tokens": 160,
+      "throughput_tok_s": 312.4,
+      "latency_p50_s": 0.063,
+      "latency_p99_s": 0.067,
+      "ttft_p50_s": 0.004,
+      "concurrency": 8
+    },
+    {
+      "wall_time_s": 1.06,
+      "total_output_tokens": 320,
+      "throughput_tok_s": 302.01,
+      "latency_p50_s": 0.065,
+      "latency_p99_s": 0.075,
+      "ttft_p50_s": 0.004,
+      "concurrency": 16
+    }
+  ],
+  "continuous_batching": [
+    {
+      "wall_time_s": 0.063,
+      "total_output_tokens": 20,
+      "throughput_tok_s": 315.75,
+      "latency_p50_s": 0.063,
+      "latency_p99_s": 0.063,
+      "ttft_p50_s": 0.004,
+      "concurrency": 1
+    },
+    {
+      "wall_time_s": 0.086,
+      "total_output_tokens": 40,
+      "throughput_tok_s": 464.89,
+      "latency_p50_s": 0.086,
+      "latency_p99_s": 0.086,
+      "ttft_p50_s": 0.007,
+      "concurrency": 2
+    },
+    {
+      "wall_time_s": 0.141,
+      "total_output_tokens": 80,
+      "throughput_tok_s": 566.87,
+      "latency_p50_s": 0.135,
+      "latency_p99_s": 0.141,
+      "ttft_p50_s": 0.031,
+      "concurrency": 4
+    },
+    {
+      "wall_time_s": 0.245,
+      "total_output_tokens": 160,
+      "throughput_tok_s": 652.94,
+      "latency_p50_s": 0.214,
+      "latency_p99_s": 0.245,
+      "ttft_p50_s": 0.065,
+      "concurrency": 8
+    },
+    {
+      "wall_time_s": 0.46,
+      "total_output_tokens": 320,
+      "throughput_tok_s": 696.35,
+      "latency_p50_s": 0.381,
+      "latency_p99_s": 0.459,
+      "ttft_p50_s": 0.199,
+      "concurrency": 16
+    }
+  ]
+}
